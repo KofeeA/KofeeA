@@ -1,7 +1,25 @@
-- 👋 Hi, I’m @KofeeA
-- 👀 I’m interested in Python
+# Telegram-бот для Авито
 
-<!---
-KofeeA/KofeeA is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Telegram-бот, который предоставляет уведомления, статистику и админ-панель для пользователей Авито в России.
+
+## Основные возможности
+
+- Уведомления о новых сообщениях от покупателей
+- Статистика по продажам и просмотрам
+- Админ-панель для управления ботом
+- Интеграция с API Авито
+- Поддержка русскоязычной аудитории
+
+## Установка и запуск
+
+1. Установите зависимости: `npm install`
+2. Создайте файл `.env` и укажите необходимые переменные окружения
+3. Запустите бота: `npm run dev`
+
+## Переменные окружения
+
+- `TELEGRAM_BOT_TOKEN` - токен Telegram-бота от @BotFather
+- `AVITO_CLIENT_ID` - ID клиента для API Авито
+- `AVITO_CLIENT_SECRET` - секретный ключ для API Авито
+- `MONGODB_URI` - строка подключения к MongoDB
+- `ADMIN_CHAT_ID` - ID администратора бота
