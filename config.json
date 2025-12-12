@@ -1,0 +1,17 @@
+{
+    "num_threads": 2,
+    "use_proxy": false,
+    "proxy_list": [],
+    "delay_between_attempts": [30, 60],
+    "timeout": 30,
+    "headless": true,
+    "account_preferences": {
+        "first_names": ["John", "Jane", "Michael", "Sarah", "David", "Emily", "Robert", "Lisa", "James", "Maria", "William", "Jennifer"],
+        "last_names": ["Smith", "Johnson", "Williams", "Brown", "Jones", "Garcia", "Miller", "Davis", "Rodriguez", "Martinez", "Hernandez", "Lopez"],
+        "password_length": 12,
+        "birth_month": "January",
+        "birth_day": 15,
+        "birth_year": 1990,
+        "gender": "Male"
+    }
+}
