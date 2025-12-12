@@ -1,0 +1,12 @@
+{
+  "proxy_rotation_interval": 5,
+  "headless_mode": false,
+  "delay_between_registrations": [30, 60],
+  "min_age": 18,
+  "max_age": 65,
+  "captcha_api_key": "",
+  "check_proxy_before_use": true,
+  "filter_dead_proxies": true,
+  "max_registration_attempts": 3,
+  "test_mode": true
+}
